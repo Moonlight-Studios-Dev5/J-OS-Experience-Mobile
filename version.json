@@ -1,1 +1,19 @@
+{
+  "name": "J-OS Experience",
+  "displayName": "Just-OS",
+  "version": "2.4",
+  "build": "240",
+  "channel": "stable",
+  "releaseDate": "2026-12-26",
+  "publisher": "Moonlight Studios",
+  "repository": "https://github.com/Moonlight-Studios-Dev5/J-OS-Experience-Mobile",
+  "downloadUrl": "https://github.com/Moonlight-Studios-Dev5/J-OS-Experience-Mobile/releases/latest",
+  "changelog": [
+    "Updated branding to Just-OS in Settings -> About and Terms & Conditions.",
+    "Added Android SystemBridge with Shutdown, Sleep, and Restart power controls.",
+    "Upgraded Quick Panel with new toggles, sliders, and Power button.",
+    "Reorganized Settings and added .perf-mode toggle for smoother performance on low-end phones.",
+    "Removed the 5-day automatic updater in favor of manual checks."
+  ]
+}
 
